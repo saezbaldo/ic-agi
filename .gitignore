@@ -30,6 +30,12 @@ ic_agi/formal/states/
 # X poster credentials (keep local only)
 x_poster/
 
+# Marketing / strategy docs (internal only — repo is public)
+MARKETING_STRATEGY.md
+AHMAD_STRATEGY.md
+PLAN-A_IC-AGI_Competitive_Analysis.md
+PLAN-A_IC-AGI_MVP_Prompt.txt
+
 # Misc
 *.log
 *.zip
